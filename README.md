@@ -19,22 +19,21 @@ Please feel free to contact us via [jinxi.li@connect.polyu.hk](jinxi.li@connect.
 
 ## 📹 Demo
 
-[//]: # (<p>)
-
-[//]: # (    <img width="100%" alt="pipeline" src="./assets/demo.gif">)
-
-[//]: # (</p>)
+<p>
+    <img width="100%" alt="pipeline" src="./assets/demo.gif">
+</p>
 
 
 ## 📢 News
+- **2025-09-17**: A presentation video in Chinese is available [here](https://www.bilibili.com/video/BV1xfpazkEbm/?share_source=copy_web).
 - **2025-02-26**: TRACE is accepted by ICCV2025 🎉！ 
 
 ## 📋 TODO
 - [x] Submit the paper onto arXiv. 
 - [x] Release Dynamic Multipart dataset.
 - [x] Release training codes. 
+- [x] Provide a video demo.
 - [ ] Release segmentation codes.
-- [ ] Provide a video demo.
 - [ ] Release continual learning codes.
 
 
