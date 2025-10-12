@@ -83,6 +83,7 @@ Datasets can be downloaded from HuggingFace:
 - [Dynamic Objects](https://huggingface.co/datasets/scintigimcki/DynamicObjects)
 - [Dynamic Indoor Scenes](https://huggingface.co/datasets/scintigimcki/DynamicIndoorScenes)
 - [Dynamic Multiparts](https://huggingface.co/datasets/scintigimcki/DynamicMultiParts)
+- [NVIDIA Dynamic Scenes](https://huggingface.co/datasets/scintigimcki/DynScenesExtrap)
 
 
 ## 😊 Acknowledgement
