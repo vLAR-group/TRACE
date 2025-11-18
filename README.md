@@ -84,6 +84,8 @@ Datasets can be downloaded from HuggingFace:
 - [Dynamic Indoor Scenes](https://huggingface.co/datasets/scintigimcki/DynamicIndoorScenes)
 - [Dynamic Multiparts](https://huggingface.co/datasets/scintigimcki/DynamicMultiParts)
 
+For ParticleNerf dataset, please download the original dataset from their [official website](https://github.com/jc211/ParticleNeRF?tab=readme-ov-file). You can preprocess the dataset using the scripts in `datasets_preprocess` folder, first `split` then `sep_time_particle`. For the initial points for particle nerf, just simply use the same random initialized points as bat scene from Dynamic Objects dataset. 
+
 
 ## 😊 Acknowledgement
 This work is adapted from [Deformable-3DGS](https://github.com/ingra14m/Deformable-3D-Gaussians), [NVFi](https://github.com/vLAR-group/NVFi), and [FreeGave](https://github.com/vLAR-group/TRACE),
