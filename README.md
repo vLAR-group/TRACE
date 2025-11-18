@@ -83,6 +83,7 @@ Datasets can be downloaded from HuggingFace:
 - [Dynamic Objects](https://huggingface.co/datasets/scintigimcki/DynamicObjects)
 - [Dynamic Indoor Scenes](https://huggingface.co/datasets/scintigimcki/DynamicIndoorScenes)
 - [Dynamic Multiparts](https://huggingface.co/datasets/scintigimcki/DynamicMultiParts)
+- [NVIDIA Dynamic Scenes](https://huggingface.co/datasets/scintigimcki/DynScenesExtrap)
 
 For ParticleNerf dataset, please download the original dataset from their [official website](https://github.com/jc211/ParticleNeRF?tab=readme-ov-file). You can preprocess the dataset using the scripts in `datasets_preprocess` folder, first `split` then `sep_time_particle`. For the initial points for particle nerf, just simply use the same random initialized points as bat scene from Dynamic Objects dataset. 
 
